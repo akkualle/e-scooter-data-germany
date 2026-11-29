@@ -1,0 +1,71 @@
+id,model,brand,street_legal_de,range_km_manufacturer,motor_w,battery_wh,weight_kg,max_speed_kmh,akkualle_score,source_url
+apollo-city,City Pro,Apollo,false,69,500,960,18.5,20,77,https://akku-alle.de/scooter/apollo-city
+ausom-l1-abe,L1,Ausom,true,90,500,998,28.4,20,91,https://akku-alle.de/scooter/ausom-l1-abe
+egret-gt,GT (20Ah),Egret,true,100,500,949,33,20,84,https://akku-alle.de/scooter/egret-gt
+egret-x-core,X Core,Egret,true,55,350,499,21.8,20,89,https://akku-alle.de/scooter/egret-x-core
+egret-x-prime,X Prime,Egret,true,65,500,649,24.5,20,78,https://akku-alle.de/scooter/egret-x-prime
+egret-x-ultra,X Ultra,Egret,true,90,500,865,25.8,20,83,https://akku-alle.de/scooter/egret-x-ultra
+epowerfun-epf-2-pro-490-wechselakku,ePF-2 PRO 490 Wh (Wechselakku),ePowerFun,true,60,500,490,22.2,20,,https://akku-alle.de/scooter/epowerfun-epf-2-pro-490-wechselakku
+epowerfun-epf-2-pro-653-wechselakku,ePF-2 PRO 653 Wh (Wechselakku),ePowerFun,true,80,500,653,22.6,20,,https://akku-alle.de/scooter/epowerfun-epf-2-pro-653-wechselakku
+epowerfun-epf-2-pro-816,ePF-2 Pro 816,ePowerFun,true,100,500,816,23.8,20,76,https://akku-alle.de/scooter/epowerfun-epf-2-pro-816
+epowerfun-epf-3-864,ePF-3 864,ePowerFun,true,100,500,864,23.8,20,,https://akku-alle.de/scooter/epowerfun-epf-3-864
+epowerfun-epf-pulse-960,ePF-PULSE+ 960,ePowerFun,true,100,500,960,26,20,88,https://akku-alle.de/scooter/epowerfun-epf-pulse-960
+iscooter-i9m,i9M,iScooter,true,30,420,270,14,20,,https://akku-alle.de/scooter/iscooter-i9m
+iscooter-t4,T4,iScooter,true,70,500,600,23.7,20,,https://akku-alle.de/scooter/iscooter-t4
+iscooter-t8,T8,iScooter,true,100,500,720,,20,,https://akku-alle.de/scooter/iscooter-t8
+isinwheel-e9-max,E9TMax,isinwheel,true,40,500,360,15,20,73,https://akku-alle.de/scooter/isinwheel-e9-max
+joyor-y8-s,Y8-S,JOYOR,true,90,500,1248,25.1,20,,https://akku-alle.de/scooter/joyor-y8-s
+kukirin-g2-pro,G2 Pro (ABE),Kukirin,true,65,500,749,22.3,20,,https://akku-alle.de/scooter/kukirin-g2-pro
+navee-g5-max,G5 Max,NAVEE,true,70,500,477,22.6,20,,https://akku-alle.de/scooter/navee-g5-max
+navee-gt3-de,GT3 DE,NAVEE,true,50,350,358,21,20,74,https://akku-alle.de/scooter/navee-gt3-de
+navee-gt3-max,GT3 Max,NAVEE,true,65,400,597,23,20,82,https://akku-alle.de/scooter/navee-gt3-max
+navee-gt3-pro,GT3 Pro,NAVEE,true,60,400,477,22,20,78,https://akku-alle.de/scooter/navee-gt3-pro
+navee-gt5-max,GT5 Max,NAVEE,true,90,500,597,24.8,20,,https://akku-alle.de/scooter/navee-gt5-max
+navee-gt5-pro,GT5 Pro,NAVEE,true,75,500,562,24.9,20,,https://akku-alle.de/scooter/navee-gt5-pro
+navee-n65i,N65i,NAVEE,true,65,450,600,22.8,20,84,https://akku-alle.de/scooter/navee-n65i
+navee-n65i-ii,N65i II,NAVEE,true,70,500,477,23.6,20,90,https://akku-alle.de/scooter/navee-n65i-ii
+navee-s60,S60,NAVEE,true,50,450,477,25,20,76,https://akku-alle.de/scooter/navee-s60
+navee-st3,ST3,NAVEE,true,55,450,477,24,20,,https://akku-alle.de/scooter/navee-st3
+navee-st3-pro,ST3 Pro,NAVEE,true,75,450,596,25.3,20,75,https://akku-alle.de/scooter/navee-st3-pro
+navee-st5-max,ST5 Max,NAVEE,true,90,500,597,25.4,20,85,https://akku-alle.de/scooter/navee-st5-max
+navee-ut5-max,UT5 Max,NAVEE,true,100,500,716,34,20,87,https://akku-alle.de/scooter/navee-ut5-max
+navee-xt5-max,XT5 Max,NAVEE,true,110,500,899,35.6,20,85,https://akku-alle.de/scooter/navee-xt5-max
+navee-xt5-ultra,XT5 Ultra,NAVEE,true,75,500,899,39,20,,https://akku-alle.de/scooter/navee-xt5-ultra
+niu-kqi3-max,KQi3 Max,NIU,true,65,450,608,21.1,20,84,https://akku-alle.de/scooter/niu-kqi3-max
+niu-kqi3-pro,KQi3 Pro,NIU,true,50,350,486,20.3,20,79,https://akku-alle.de/scooter/niu-kqi3-pro
+odys-alpha-x5,Alpha X5,Odys,true,50,350,367,19,20,68,https://akku-alle.de/scooter/odys-alpha-x5
+rcb-d7-nfc,D7 NFC (20.8Ah),RCB,true,100,500,998,28.4,20,89,https://akku-alle.de/scooter/rcb-d7-nfc
+rcb-ev85f,EV85F,RCB,true,30,400,281,15,20,76,https://akku-alle.de/scooter/rcb-ev85f
+segway-ninebot-e2-d,Ninebot E2 D,Segway,true,25,250,220,15,20,,https://akku-alle.de/scooter/segway-ninebot-e2-d
+ninebot-e2-pro-d,Ninebot E2 Pro D,Segway,true,35,350,275,18.8,20,72,https://akku-alle.de/scooter/ninebot-e2-pro-d
+segway-ninebot-e3-d,Ninebot E3 D,Segway,true,45,400,276,17.5,20,76,https://akku-alle.de/scooter/segway-ninebot-e3-d
+segway-ninebot-e3-pro-d,Ninebot E3 Pro D,Segway,true,55,400,368,17.9,20,,https://akku-alle.de/scooter/segway-ninebot-e3-pro-d
+ninebot-f2-pro-d,Ninebot F2 PRO D,Segway,true,55,450,460,18.5,20,81,https://akku-alle.de/scooter/ninebot-f2-pro-d
+segway-ninebot-f2-pro-ii-d,Ninebot F2 Pro II D,Segway,true,65,,460,17.8,20,,https://akku-alle.de/scooter/segway-ninebot-f2-pro-ii-d
+segway-ninebot-f3-d,Ninebot F3 D,Segway,true,70,450,477,18.6,20,,https://akku-alle.de/scooter/segway-ninebot-f3-d
+ninebot-f3-pro-d,Ninebot F3 PRO D,Segway,true,70,500,477,19.3,20,91,https://akku-alle.de/scooter/ninebot-f3-pro-d
+ninebot-max-g3-d,Ninebot Max G3 D,Segway,true,75,500,597,24.6,20,83,https://akku-alle.de/scooter/ninebot-max-g3-d
+segway-ninebot-max-g3-pro-d,Ninebot Max G3 Pro D,Segway,true,120,500,899,24.9,20,,https://akku-alle.de/scooter/segway-ninebot-max-g3-pro-d
+superscooter-gt3-d,SuperScooter GT3 D,Segway,true,95,500,899,39.5,20,86,https://akku-alle.de/scooter/superscooter-gt3-d
+segway-zt3-max-d,ZT3 Max D,Segway,true,80,500,717,33.6,20,,https://akku-alle.de/scooter/segway-zt3-max-d
+segway-zt3-pro-d,ZT3 Pro D,Segway,true,70,500,597,29.7,20,75,https://akku-alle.de/scooter/segway-zt3-pro-d
+teverun-blade-mini-pro,Blade Mini Pro eKFV,Teverun,true,60,500,1170,31.2,20,89,https://akku-alle.de/scooter/teverun-blade-mini-pro
+teverun-blade-mini-ultra,Blade Mini Ultra eKFV,Teverun,true,90,500,1560,32.8,20,89,https://akku-alle.de/scooter/teverun-blade-mini-ultra
+teverun-fighter-mini,Fighter Mini Pro eKFV 2026,Teverun,true,100,500,1602,35.6,20,89,https://akku-alle.de/scooter/teverun-fighter-mini
+todimart-g2-abe,G2 ABE,TODIMART,true,45,500,624,22.5,20,84,https://akku-alle.de/scooter/todimart-g2-abe
+trittbrett-emma,Emma,Trittbrett,true,35,350,281,14,20,,https://akku-alle.de/scooter/trittbrett-emma
+trittbrett-fritz-2,Fritz 2.0,Trittbrett,true,80,500,864,27.4,20,81,https://akku-alle.de/scooter/trittbrett-fritz-2
+trittbrett-hilde,"Hilde („The Beast"") – ABE 20 km/h",Trittbrett,true,45,500,960,40,20,87,https://akku-alle.de/scooter/trittbrett-hilde
+trittbrett-kalle,Kalle,Trittbrett,true,35,350,281,14,20,,https://akku-alle.de/scooter/trittbrett-kalle
+trittbrett-paul,"Paul (14,7 Ah)",Trittbrett,true,75,500,706,24.2,20,,https://akku-alle.de/scooter/trittbrett-paul
+trittbrett-sultan-plus,Sultan Plus,Trittbrett,true,60,500,540,19,20,86,https://akku-alle.de/scooter/trittbrett-sultan-plus
+vmax-vx2-hub,VX2 Hub (874Wh),VMAX,true,90,500,874,25.9,20,92,https://akku-alle.de/scooter/vmax-vx2-hub
+vmax-vx4-st,VX4 ST,VMAX,true,75,500,874,28.5,20,83,https://akku-alle.de/scooter/vmax-vx4-st
+vmax-vx5-pro-st,VX5 Pro ST,VMAX,true,30,400,280,16.7,20,74,https://akku-alle.de/scooter/vmax-vx5-pro-st
+xiaomi-scooter-4-lite-2nd,Electric Scooter 4 Lite (2nd Gen),Xiaomi,true,25,300,221,16.2,20,65,https://akku-alle.de/scooter/xiaomi-scooter-4-lite-2nd
+xiaomi-scooter-4-ultra,Electric Scooter 4 Ultra,Xiaomi,true,70,500,561,24.5,20,72,https://akku-alle.de/scooter/xiaomi-scooter-4-ultra
+xiaomi-scooter-6,Electric Scooter 6,Xiaomi,true,45,400,360,26.3,20,80,https://akku-alle.de/scooter/xiaomi-scooter-6
+xiaomi-scooter-6-lite,Electric Scooter 6 Lite,Xiaomi,true,25,300,216,18.1,20,68,https://akku-alle.de/scooter/xiaomi-scooter-6-lite
+xiaomi-scooter-6-max,Electric Scooter 6 Max,Xiaomi,true,70,450,468,29.7,20,89,https://akku-alle.de/scooter/xiaomi-scooter-6-max
+xiaomi-scooter-6-pro,Electric Scooter 6 Pro,Xiaomi,true,70,400,468,27.3,20,82,https://akku-alle.de/scooter/xiaomi-scooter-6-pro
+xiaomi-scooter-6-ultra,Electric Scooter 6 Ultra,Xiaomi,true,75,500,585,33.7,20,89,https://akku-alle.de/scooter/xiaomi-scooter-6-ultra
